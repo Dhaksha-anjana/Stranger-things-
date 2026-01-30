@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>STRANGER THINGS | Fan Portal</title>
+    <link rel="shortcut icon" href="../images/st.png" type="image/x-icon">
+    <style>
+        /* 2026 Modern Dark Theme */
+        body {
+            background-color: #0b0b0b;
+            color: #ffffff;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 0;
+            border-bottom: 2px solid #e2b714; /* Stranger Things Gold */
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            color: #db202c; /* Stranger Things Red */
+            font-size: 3.5rem;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+            margin: 0;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        /* Image Map Container */
+        .map-section {
+            background: #1a1a1a;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(219, 32, 44, 0.3);
+            margin-bottom: 40px;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+        }
+
+        /* Navigation Links Styling */
+        .nav-box {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin: 30px 0;
+        }
+
+        .btn-link {
+            background-color: #db202c;
+            color: white;
+            padding: 15px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn-link:hover {
+            background-color: #ffffff;
+            color: #db202c;
+            transform: scale(1.05);
+        }
+
+        /* 2026 Special Update Section */
+        .news-flash {
+            background-color: #1c1c1c;
+            border-left: 5px solid #e2b714;
+            padding: 15px;
+            margin: 20px 0;
+            text-align: left;
+        }
+
+        footer {
+            margin-top: 50px;
+            color: #666;
+            font-size: 0.9rem;
+        }
+
+        a.top-link {
+            color: #e2b714;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>STRANGER THINGS</h1>
+    <p>Official Series Archive & Character Database</p>
+</header>
+
+<div class="container">
+    
+    <div class="news-flash">
+        <strong>LATEST UPDATE: Jan 12, 2026</strong><br>
+        Netflix has just released the official behind-the-scenes documentary: 
+        <em>"One Last Adventure: The Making of Stranger Things 5."</em>
+    </div>
+
+    <h2>Interactive Character Map</h2>
+    <p>Select a character from the image below to view their journey through all 5 seasons.</p>
+    
+    <div class="map-section">
+        <img src="../images/strangerthings.jpg" alt="strangerthings" usemap="#stmap">
+        <map name="stmap">
+            <area target="_top" alt="DUSTIN" title="DUSTIN" href="../html/dustin.html" coords="82,341,166,202" shape="rect">
+            <area target="_top" alt="LUCAS" title="LUCAS" href="../html/lucas.html" coords="445,188,551,343" shape="rect">
+            <area target="_top" alt="MIKE" title="MIKE" href="../html/mike.html" coords="370,178,437,344" shape="rect">
+            <area target="_top" alt="WILL" title="WILL" href="../html/will.html" coords="176,194,254,340" shape="rect">
+            <area target="_top" alt="DEMAGRAGON" title="DEMAGRAGON" href="../html/demagragons.html" coords="169,9,435,175" shape="rect">
+            <area target="_top" alt="ELEVEN" title="ELEVEN" href="../html/eleven.html" coords="261,204,363,342" shape="rect">
+        </map>
+    </div>
+
+    <h2>Series Guides</h2>
+    <div class="nav-box">
+        <a href="../html/list.html" class="btn-link">Season Breakdowns</a>
+        <a href="../html/table.html" class="btn-link">Viewing Table</a>
+    </div>
+
+    <section style="text-align: left; background: #1a1a1a; padding: 20px; border-radius: 10px;">
+        <h3>Series Recap (2016-2025)</h3>
+        <p>After a decade of mystery, the battle for Hawkins concluded on December 31, 2025. This portal serves as a permanent record of the 42 episodes that defined a generation. Explore the links above to relive the battle against the Upside Down and Vecna's final stand.</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Hawkins Lab Archive. All Rights Reserved.</p>
+        <a href="#" class="top-link">↑ Back to Navigation</a>
+    </footer>
+</div>
+
+</body>
+</html>
